@@ -6,7 +6,7 @@ Using array signal processing, the temporal and spatial properties (or parameter
 
 #Goals#
 
-There are different methods of processing information acquired from sensor array. Goal of this project is to test and compare different algorithms and methods of sensor array processing. In this project used microphone array, particular case of sensor array.
+There are different methods of processing information acquired from sensor array. Goal of this project is to test and compare different algorithms and methods of sensor array processing to find which of them are better. In this project used microphone array, particular case of sensor array.
 
 List of compared algorithms:
 * Delay-Sum
