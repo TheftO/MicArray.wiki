@@ -1,6 +1,6 @@
 #Prerequisites#
 
-To run tests you will need installed [HARK](http://www.hark.jp/wiki.cgi?page=Softwares).
+To run tests you will need to install [HARK](http://www.hark.jp/wiki.cgi?page=Softwares) and [Node.js](https://nodejs.org/).
 
 #Using#
 
