@@ -7,11 +7,13 @@ To run tests you will need installed [HARK](http://www.hark.jp/wiki.cgi?page=Sof
 Open beamforming.n in Flowdesigner or execute bf-test-cmd.n with batchflow.exe. For GHDSS algorithm execute tests-cmd.n with batchflow.exe.
 
 Parameters of bf-test-cmd.n:
+
 1. File to process
 
 Parameters of tests-cmd.n:
-1. Stationary noise factor
-2. Specter smooth factor
+
+1. Stationary noise factor 
+2. Specter smooth factor 
 3. Amp leak factor
 4. Stationary noise mixture factor
 5. Leak factor
