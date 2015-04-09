@@ -61,3 +61,5 @@ Parameters of tests-cmd.n:
 47. Result file prefix 11
 48. Transfer function file name
 49. Input file name
+
+After running those files will create processed output files which must be compared with any desired tests.
