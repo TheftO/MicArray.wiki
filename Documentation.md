@@ -2,11 +2,22 @@
 
 To run tests you will need to install [HARK](http://www.hark.jp/wiki.cgi?page=Softwares) and [Node.js](https://nodejs.org/).
 
-#Using#
+#Usage#
 
-Open beamforming.n in Flowdesigner or execute bf-test-cmd.n with batchflow.exe. For GHDSS algorithm execute tests-cmd.n with batchflow.exe.
+For DS, WDS, Null and ISLE algorithms without postprocessing open and run beamforming.n in HARK Designer or execute bf-test-cmd.n with batchflow.exe. 
+For DS, WDS, Null and ISLE algorithms with postprocessing open and run beamforming_hrle_post.n in HARK Designer.
+For GHDSS algorithm without postprocessing execute ghdss_test_cmd.n with batchflow.exe.
+For GHDSS algorithm with postprocessing execute tests_cmd.n with batchflow.exe.
+
+##Console parameters##
+
+Bf-test-cmd.n, ghdss-test-cmd.n and tests-cmd.n require to enter some parameters, when executed from console.
 
 Parameters of bf-test-cmd.n:
+
+1. File to process
+
+Parameters of ghdss-test-cmd.n:
 
 1. File to process
 
