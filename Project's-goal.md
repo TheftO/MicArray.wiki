@@ -15,4 +15,4 @@ List of compared algorithms:
 * ISLE
 * GHDSS
 
-For GHDSS also was compared with and without postprocessing.
+They was compared with and without postprocessing.
