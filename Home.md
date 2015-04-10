@@ -1,4 +1,4 @@
-This project about comparing different algorithms of sensor array data processing.
+This project is about comparing different algorithms of sensor array data processing.
 All tests was build on the base of [HARK](http://www.hark.jp/wiki.cgi?page=MainPage) framework.
 
 #Resources#
