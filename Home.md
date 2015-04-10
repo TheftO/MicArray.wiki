@@ -5,4 +5,5 @@ All tests was build on the base of [HARK](http://www.hark.jp/wiki.cgi?page=MainP
 * [[Project's goal|Project's-goal]]
 * [[Installation|Installation]]
 * [[Documentation|Documentation]]
+* [[Development information| Development]]
 
