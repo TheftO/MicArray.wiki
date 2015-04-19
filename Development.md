@@ -10,6 +10,22 @@ Project consists of five HARK network files:
 4. ghdss_test_cmd.n - processing with GHDSS algorithm
 5. tests_cmd.n - processing with GHDSS with postprocessing, for running from console
 
+#Examples of main loops:#
+
+##Beamforming.n##
+
+![](http://i62.tinypic.com/o735l0.png)
+
+##Bf_test_cmd.n##
+
+![](http://i60.tinypic.com/xfcgi1.png)
+
+##Ghdss_test_cmd.n##
+
+![](http://i58.tinypic.com/1sdsw2.png)
+
+Main loops of tests_cmd.n and beamforming_hrle_post.n was not presented due to their size.
+
 #Contacts#
 
 Alexey Kozlyaev alex.kozliayev@gmail.com
