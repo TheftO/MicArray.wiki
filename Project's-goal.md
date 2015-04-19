@@ -15,4 +15,5 @@ List of compared algorithms:
 * ISLE
 * GHDSS
 
+About that algorithms you may [here](http://www.hark.jp/document/2.1.0/hark-document-en/subsec-BeamForming.html) and [here](http://www.hark.jp/document/2.1.0/hark-document-en/subsec-GHDSS.html).
 They was compared with and without postprocessing.
