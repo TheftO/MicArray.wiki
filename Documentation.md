@@ -59,17 +59,17 @@ Parameters of tests-cmd.n:
 34. Local voice probability factor
 35. Minimum voice pause probability
 36. Maximum voice pause probability
-37. Result file prefix 1
-38. Result file prefix 2
-39. Result file prefix 3
-40. Result file prefix 4
-41. Result file prefix 5
-42. Result file prefix 6
-43. Result file prefix 7
-44. Result file prefix 8
-45. Result file prefix 9
-46. Result file prefix 10
-47. Result file prefix 11
+37. Result file prefix for Post-filter + Background Noise Estimator
+38. Result file prefix for Post-filter + HRLE + Estimated level + Background Noise Estimator
+39. Result file prefix for Post-filter + HRLE + Background Noise Estimator
+40. Result file prefix for Post-filter + Subtraction and Gain + Background Noise Estimator
+41. Result file prefix for HRLE + Estimated level + Post-filter + Background Noise Estimator
+42. Result file prefix for HRLE + Estimated level + Post-filter + Subtraction and Gain + Background Noise Estimator
+43. Result file prefix for HRLE + Post-filter + Background Noise Estimator
+44. Result file prefix for HRLE + Post-filter + Subtraction and Gain + Background Noise Estimator
+45. Result file prefix for HRLE + Estimated level
+46. Result file prefix for HRLE
+47. HRLE level
 48. Transfer function file name
 49. Input file name
 
