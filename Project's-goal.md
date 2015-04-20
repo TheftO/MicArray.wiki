@@ -9,11 +9,10 @@ Using array signal processing, the temporal and spatial properties (or parameter
 There are different methods of processing information acquired from sensor array. Goal of this project is to test and compare different algorithms and methods of sensor array processing to find which of them are better. In this project used microphone array, particular case of sensor array.
 
 List of compared algorithms:
-* Delay-Sum
-* Weighted Delay-Sum
-* Null
-* ISLE
-* GHDSS
+* [Delay-Sum](http://www.labbookpages.co.uk/audio/beamforming/delaySum.html)
+* [Weighted Delay-Sum](http://users.ece.utexas.edu/~bevans/courses/ee381k/lectures/SonarBeamforming/lecture12/continuous.html)
+* [Null](http://en.wikipedia.org/wiki/Zero-forcing_precoding)
+* [ILSE](http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=739321&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D739321)
+* [GHDSS](http://www.hark.jp/document/2.1.0/hark-document-en/subsec-GHDSS.html)
 
-About that algorithms you may [here](http://www.hark.jp/document/2.1.0/hark-document-en/subsec-BeamForming.html) and [here](http://www.hark.jp/document/2.1.0/hark-document-en/subsec-GHDSS.html).
 They was compared with and without postprocessing.
